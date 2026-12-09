@@ -1,0 +1,97 @@
+{
+  "app": {
+    "title": "Notice 101"
+  },
+  "notices": {
+    "title": "Notices",
+    "loading": "Loading notices",
+    "markAllRead": "Mark all read",
+    "unreadCount": "{} unread",
+    "new": "New",
+    "status": {
+      "unread": "Unread",
+      "read": "Read"
+    },
+    "filter": {
+      "label": "Filters",
+      "all": "All",
+      "unread": "Unread"
+    },
+    "category": {
+      "exams": "Exams",
+      "classes": "Classes",
+      "general": "General"
+    },
+    "time": {
+      "justNow": "Just now",
+      "minutesAgo": "{} min ago",
+      "hoursAgo": "{} h ago",
+      "yesterday": "Yesterday",
+      "published": "Published {}"
+    },
+    "empty": {
+      "title": "No notices yet",
+      "subtitle": "New notices from your school show up here"
+    },
+    "caughtUp": {
+      "title": "You're all caught up",
+      "subtitle": "No unread notices right now. Pull down to check again."
+    },
+    "categoryEmpty": {
+      "title": "Nothing here yet",
+      "subtitle": "There are no notices in this category for this filter."
+    },
+    "error": {
+      "title": "Couldn't load notices",
+      "offline": "Check your connection and try again.",
+      "server": "Something went wrong on our side. Please try again.",
+      "retry": "Retry"
+    },
+    "snack": {
+      "markReadFailed": "Couldn't mark as read",
+      "markUnreadFailed": "Couldn't mark as unread",
+      "markAllFailed": "Couldn't mark all as read",
+      "markedRead": "Marked as read",
+      "markedUnread": "Marked as unread",
+      "allMarkedRead": "All notices marked as read",
+      "refreshFailed": "Couldn't refresh. Showing your last notices.",
+      "linkFailed": "Couldn't open the link",
+      "retry": "Retry",
+      "undo": "Undo"
+    },
+    "swipe": {
+      "markRead": "Mark read",
+      "markUnread": "Mark unread"
+    },
+    "attachment": "Open attachment",
+    "hasAttachment": "Has an attachment",
+    "a11y": {
+      "open": "Open notice",
+      "close": "Close notice"
+    }
+  },
+  "settings": {
+    "menu": "More options",
+    "language": "Language",
+    "english": "English",
+    "bangla": "বাংলা",
+    "theme": "Theme",
+    "system": "System",
+    "light": "Light",
+    "dark": "Dark",
+    "debug": "Debug tools"
+  },
+  "debug": {
+    "title": "Debug tools",
+    "subtitle": "Each switch makes the mock API misbehave so you can see the error and rollback states.",
+    "failNextLoad": "Fail the next load",
+    "failNextLoadHint": "The next GET /notices returns an error once.",
+    "failNextSave": "Fail the next save",
+    "failNextSaveHint": "The next read or unread save returns an error once.",
+    "serveEmpty": "Serve an empty list",
+    "serveEmptyHint": "GET /notices returns no notices until you turn this off.",
+    "reload": "Reload notices",
+    "reset": "Reset demo data",
+    "resetDone": "Demo data reset"
+  }
+}
